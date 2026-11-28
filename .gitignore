@@ -1,0 +1,26 @@
+# dependencies and build output
+node_modules/
+dist/
+.vite/
+coverage/
+
+# environment / secrets (only the placeholder file is committed)
+.env
+.env.*
+!.env.example
+
+# local tool settings
+.claude/settings.local.json
+
+# hackathon submission deliverables — kept locally, uploaded to the hackathon platform, not part of the source repo
+SUBMISSION/
+
+# backups, temporary and OS files
+*_backups/
+*.bak
+*.tmp
+*.orig
+~$*
+*.log
+.DS_Store
+Thumbs.db

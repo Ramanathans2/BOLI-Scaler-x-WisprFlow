@@ -1,0 +1,8 @@
+services:
+  boli:
+    build: .
+    image: boli:latest
+    # BOLI_PORT is optional (see .env.example); without a .env file the app is on port 3000
+    ports:
+      - "${BOLI_PORT:-3000}:80"
+    restart: unless-stopped
